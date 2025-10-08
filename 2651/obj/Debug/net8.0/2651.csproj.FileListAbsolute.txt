@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\2651\bin\Debug\net8.0\2651.exe
+C:\Users\Administrator\Desktop\2651\bin\Debug\net8.0\2651.deps.json
+C:\Users\Administrator\Desktop\2651\bin\Debug\net8.0\2651.runtimeconfig.json
+C:\Users\Administrator\Desktop\2651\bin\Debug\net8.0\2651.dll
+C:\Users\Administrator\Desktop\2651\bin\Debug\net8.0\2651.pdb
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.dll
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\refint\2651.dll
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.pdb
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\2651.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\2651\obj\Debug\net8.0\ref\2651.dll
